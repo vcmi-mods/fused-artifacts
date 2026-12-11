@@ -17,13 +17,13 @@
 				"subtype" : "summonBoat",
 				"type" : "SPELL",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"scuttleBoat" : {
 				"subtype" : "scuttleBoat",
 				"type" : "SPELL",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"boarding" : {
 				"type" : "FREE_SHIP_BOARDING",
@@ -35,8 +35,17 @@
 	"core:angelicAlliance" : {
 		"fusedComponents" : true,
 		"bonuses" : {
-			"alignmentMix" : {
-				"type" : "NONEVIL_ALIGNMENT_MIX",
+			"alignmentMixGood" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "PLAYER",
+				"val" : 0,
+				"valueType" : "BASE_NUMBER"
+			},
+			"alignmentMixNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
+				"propagator" : "PLAYER",
 				"val" : 0,
 				"valueType" : "BASE_NUMBER"
 			},
@@ -320,7 +329,7 @@
 			"lvl4spellsImmunity" : {
 				"type" : "LEVEL_SPELL_IMMUNITY",
 				"val" : 4,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 			"attack" : {
 				"subtype" : "attack",
