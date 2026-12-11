@@ -2,8 +2,17 @@
 	"core:angelicAlliance" : {
 		"fusedComponents" : true,
 		"bonuses" : {
-			"alignmentMix" : {
-				"type" : "NONEVIL_ALIGNMENT_MIX",
+			"alignmentMixGood" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentGood",
+				"propagator" : "PLAYER",
+				"val" : 0,
+				"valueType" : "BASE_NUMBER"
+			},
+			"alignmentMixNeutral" : {
+				"type" : "ALIGNMENT_MIX",
+				"subtype" : "alignmentNeutral",
+				"propagator" : "PLAYER",
 				"val" : 0,
 				"valueType" : "BASE_NUMBER"
 			},
